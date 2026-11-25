@@ -178,6 +178,9 @@ De beschikbare `systeemrolcodes` zijn nu:
 
 Optioneel is per Resource-endpoint een geldigheidsperiode mee te geven. Daarmee kan de adreslijst geactualiseerd worden voordat er een feitelijke wijziging in de werking van dat resource-endpoint ook heeft plaatsgevonden. 
 
+Deze aanvulling is naar aanleiding van [RFC26285 Aanvullen metadata tijdelijk adreslijst
+](https://github.com/iStandaarden/iWlz_RequestForChange/issues/285)
+
 ### Mogelijke situaties
 
 **Betekenis**
@@ -186,8 +189,8 @@ Optioneel is per Resource-endpoint een geldigheidsperiode mee te geven. Daarmee 
 |---|---|---|
 | *afwezig* | *afwezig* | Endpoint is actueel |
 | gevuld | *afwezig* | Endpoint is actief vanaf het moment gevuld in start |
-| *afwezig* | gevuld | endpoint is actief tot het moment gevuld in end |
-| gevuld | gevuld | Endpoint is actief in de tussenliggende periode vanaf het moment gevuld in start en tot het moment gevuld in end |
+| *afwezig* | gevuld | endpoint is actief tot en met het moment gevuld in end |
+| gevuld | gevuld | Endpoint is actief in de tussenliggende periode vanaf het moment gevuld in start en tot en met het moment gevuld in end |
 
 **Overlap**  
 Overlap in geldigheidsperiodes voor dezelfde Gegevensdienst en Systeemrolcode is toestaan. Dit maakt bijvoorbeeld een overgangsperiode mogelijk. Hieronder enkele richtlijnen wanneer er overlap is.
